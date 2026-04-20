@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Paolo Bartell — Full-Stack · Blockchain · AI Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-logo">PB</div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta btn-rose">Hire Me</a>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <canvas id="bg-canvas"></canvas>
+    <div class="hero-content">
+      <p class="hero-location">📍 Singapore</p>
+      <h1 class="hero-name" id="heroName">Paolo Bartell</h1>
+      <div class="hero-roles">
+        <span class="role-tag">Full-Stack Engineer</span>
+        <span class="role-divider">·</span>
+        <span class="role-tag">Blockchain Architect</span>
+        <span class="role-divider">·</span>
+        <span class="role-tag">AI Engineer</span>
+      </div>
+      <p class="hero-sub" id="heroSub">10 years building clean, scalable solutions at the intersection of Web3 and AI.</p>
+      <div class="hero-actions">
+        <a href="#work" class="btn-primary btn-teal">View My Work</a>
+        <a href="#contact" class="btn-ghost btn-amber">Get In Touch</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="section-label">About</p>
+          <h2>Turning complex ideas into<br/><span class="gradient-text">elegant systems</span></h2>
+          <p>I'm a full-stack engineer with a decade of experience building products that span consumer apps, DeFi protocols, and intelligent AI systems. I care deeply about code quality, user experience, and shipping things that actually work.</p>
+          <p>Whether it's a rapid MVP or a large-scale platform, I bring the same level of dedication — full transparency on timelines, reasonable rates, and reliable deliverables.</p>
+          <div class="about-stats">
+            <div class="stat"><span class="stat-num">10+</span><span class="stat-label">Years Experience</span></div>
+            <div class="stat"><span class="stat-num">50+</span><span class="stat-label">Projects Shipped</span></div>
+            <div class="stat"><span class="stat-num">3</span><span class="stat-label">Core Domains</span></div>
+          </div>
+        </div>
+        <div class="about-visual">
+          <div class="about-card">
+            <div class="card-glow"></div>
+            <div class="card-inner">
+              <div class="av-row"><span class="av-icon">⚡</span><span>Available for new projects</span></div>
+              <div class="av-row"><span class="av-icon">🌏</span><span>Based in Singapore</span></div>
+              <div class="av-row"><span class="av-icon">🔗</span><span>Blockchain · AI · Full-Stack</span></div>
+              <div class="av-row"><span class="av-icon">🚀</span><span>MVP to Production</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="container">
+      <p class="section-label center">Expertise</p>
+      <h2 class="center">What I Build</h2>
+      <div class="skills-grid">
+
+        <div class="skill-card" data-index="0">
+          <div class="skill-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+          </div>
+          <h3>Full-Stack Development</h3>
+          <p>React, Next.js, TypeScript, TailwindCSS on the front. Node.js, Python (FastAPI/Django), Go on the back. Cloud infra on AWS, Vercel, Docker, and Kubernetes.</p>
+          <div class="skill-tags">
+            <span>React</span><span>Next.js</span><span>TypeScript</span><span>Node.js</span><span>Python</span><span>Go</span><span>AWS</span><span>Docker</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-index="1">
+          <div class="skill-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          </div>
+          <h3>Blockchain & Web3</h3>
+          <p>Smart contracts on Ethereum, Polygon, Solana, and Base. End-to-end dApps — wallets, DEXs, NFTs, DeFi protocols, DAOs. ZK Proofs and L2 scalability solutions.</p>
+          <div class="skill-tags">
+            <span>Solidity</span><span>Rust</span><span>Ethereum</span><span>Solana</span><span>DeFi</span><span>ZK Proofs</span><span>Layer-2</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-index="2">
+          <div class="skill-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.22 4.22l2.12 2.12M17.66 17.66l2.12 2.12M2 12h3M19 12h3M4.22 19.78l2.12-2.12M17.66 6.34l2.12-2.12"/></svg>
+          </div>
+          <h3>AI & Machine Learning</h3>
+          <p>LLMs, RAG pipelines, model fine-tuning, and agent-based workflows. Computer vision, predictive models, and real-time inference. Seamless AI + blockchain integration.</p>
+          <div class="skill-tags">
+            <span>LLMs</span><span>RAG</span><span>Fine-tuning</span><span>Agents</span><span>Computer Vision</span><span>Inference</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section id="work">
+    <div class="container">
+      <p class="section-label center">Portfolio</p>
+      <h2 class="center">Selected Work</h2>
+      <div class="work-grid">
+
+        <div class="work-card featured">
+          <div class="work-card-bg" style="--hue:220"></div>
+          <div class="work-card-content">
+            <div class="work-tags"><span class="tag-blockchain">DeFi</span><span class="tag-web3">Solidity</span></div>
+            <h3>Decentralized Exchange Protocol</h3>
+            <p>AMM-based DEX deployed on Ethereum and Polygon with concentrated liquidity, multi-hop routing, and on-chain governance. Processed $40M+ in volume.</p>
+            <div class="work-meta"><span>Ethereum · Polygon · Solidity · React</span></div>
+          </div>
+        </div>
+
+        <div class="work-card">
+          <div class="work-card-bg" style="--hue:280"></div>
+          <div class="work-card-content">
+            <div class="work-tags"><span class="tag-ai">AI</span><span class="tag-fullstack">Full-Stack</span></div>
+            <h3>AI-Powered RAG Platform</h3>
+            <p>Enterprise knowledge base with custom RAG pipeline, fine-tuned LLM, and real-time inference engine. Reduced query resolution time by 70%.</p>
+            <div class="work-meta"><span>Python · FastAPI · LangChain · Next.js</span></div>
+          </div>
+        </div>
+
+        <div class="work-card">
+          <div class="work-card-bg" style="--hue:160"></div>
+          <div class="work-card-content">
+            <div class="work-tags"><span class="tag-blockchain">NFT</span><span class="tag-web3">DAO</span></div>
+            <h3>On-Chain Governance System</h3>
+            <p>Full DAO infrastructure with NFT-gated voting, timelocked execution, and a custom governance token. Deployed on Base with L2 cost optimizations.</p>
+            <div class="work-meta"><span>Base · Solidity · ZK · React</span></div>
+          </div>
+        </div>
+
+        <div class="work-card">
+          <div class="work-card-bg" style="--hue:30"></div>
+          <div class="work-card-content">
+            <div class="work-tags"><span class="tag-ai">ML</span><span class="tag-fullstack">Mobile</span></div>
+            <h3>Real-Time Vision Analytics</h3>
+            <p>Cross-platform mobile app with on-device computer vision for real-time object detection and predictive analytics. Sub-50ms inference latency.</p>
+            <div class="work-meta"><span>React Native · Python · TensorFlow · AWS</span></div>
+          </div>
+        </div>
+
+        <div class="work-card">
+          <div class="work-card-bg" style="--hue:340"></div>
+          <div class="work-card-content">
+            <div class="work-tags"><span class="tag-blockchain">Solana</span><span class="tag-web3">Rust</span></div>
+            <h3>Solana DeFi Lending Protocol</h3>
+            <p>Overcollateralized lending protocol on Solana with dynamic interest rates, liquidation bots, and a React-based dashboard. Audited and mainnet-deployed.</p>
+            <div class="work-meta"><span>Solana · Rust · Anchor · TypeScript</span></div>
+          </div>
+        </div>
+
+        <div class="work-card">
+          <div class="work-card-bg" style="--hue:190"></div>
+          <div class="work-card-content">
+            <div class="work-tags"><span class="tag-ai">Agents</span><span class="tag-blockchain">Web3</span></div>
+            <h3>Autonomous AI Trading Agent</h3>
+            <p>Agent-based system that monitors on-chain signals, executes DeFi strategies autonomously, and self-optimizes via reinforcement learning feedback loops.</p>
+            <div class="work-meta"><span>Python · Solidity · LangGraph · Go</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="container">
+      <p class="section-label center">Services</p>
+      <h2 class="center">How I Can Help</h2>
+      <div class="services-list">
+        <div class="service-item">
+          <span class="service-num">01</span>
+          <div>
+            <h4>Rapid MVP Development</h4>
+            <p>From idea to deployed product in weeks, not months. Clean architecture from day one.</p>
+          </div>
+        </div>
+        <div class="service-item">
+          <span class="service-num">02</span>
+          <div>
+            <h4>Smart Contract Audits</h4>
+            <p>Security-first review of Solidity and Rust contracts. Vulnerability detection, gas optimization, and formal recommendations.</p>
+          </div>
+        </div>
+        <div class="service-item">
+          <span class="service-num">03</span>
+          <div>
+            <h4>Large-Scale Platform Engineering</h4>
+            <p>Architecture design, team collaboration, and end-to-end delivery for complex, high-traffic systems.</p>
+          </div>
+        </div>
+        <div class="service-item">
+          <span class="service-num">04</span>
+          <div>
+            <h4>AI/Blockchain Integration</h4>
+            <p>Experimental and production-grade systems that combine on-chain data with intelligent AI pipelines.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <canvas id="contact-canvas"></canvas>
+    <div class="container">
+      <p class="section-label center">Contact</p>
+      <h2 class="center">Let's Build Something</h2>
+      <p class="contact-sub center">Open to project inquiries, collaborations, and consulting engagements.</p>
+      <div class="contact-card">
+        <div class="contact-info">
+          <a href="mailto:firegridlabs@gmail.com" class="contact-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            firegridlabs@gmail.com
+          </a>
+          <a href="https://github.com/Masician" target="_blank" class="contact-link">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+            GitHub
+          </a>
+          <!-- <a href="https://linkedin.com" target="_blank" class="contact-link">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            LinkedIn
+          </a> -->
+        </div>
+        <a href="mailto:firegridlabs@gmail.com" class="btn-primary btn-violet large">Start a Conversation</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <span>© 2026 Paolo Bartell · Singapore</span>
+      <span>Built with Three.js · Crafted with care</span>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
